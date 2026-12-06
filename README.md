@@ -2,7 +2,7 @@
 
 An interactive, multi-tab Microsoft Excel dashboard designed to analyze employee headcount, attrition trends, departmental turnover, performance distribution, and workforce diversity across a dataset of **785 employees**.
 
-![HR Workforce Dashboard Preview](dashboard_preview.png)
+![HR Workforce Dashboard Preview](Screenshot%202026-12-06%20182319.png)
 
 ---
 
